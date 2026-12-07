@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J25" info="Bejelentés nem üveg desztilláló berendezésről" mainDocumentId="NAV_J25" major="1" minor="10" mukodesiMod="NORMAL" name="NAV_J25" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="Bejelentés nem üveg desztilláló berendezésről" webName="NAV_J25" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J25" info="Bejelentés nem üveg desztilláló berendezésről" mainDocumentId="NAV_J25" major="1" minor="11" mukodesiMod="NORMAL" name="NAV_J25" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="Bejelentés nem üveg desztilláló berendezésről" webName="NAV_J25" webOnell="false">
     <Form id="NAV_J25" name="NAV_J25" webDefaultLength="4" webInfo="Bejelentés nem üveg desztilláló berendezésről" webName="NAV_J25">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -3674,26 +3674,26 @@
             </TileMenus>
         </Menu>
         <Message id="1" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
-            <CalcId>101001</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
             <Msg>[Bejelentés azonosítás] Az Adatszolgáltatás mezőcsoportban minden mezőt ki kell tölteni.  (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="fatalerror">
-            <CalcId>101002</CalcId>
+            <CalcId>118</CalcId>
             <Msg>[Adatszolgáltatás] Legalább egy adatszolgáltatást ki kell töltenie.   (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="fatalerror">
-            <CalcId>101003</CalcId>
+            <CalcId>123</CalcId>
             <Msg>[Bejelentés azonosítás] Ha kitöltött a hiánypótlás meg kell adni a "Hivatkozott ügyszámot" is!   (Hibakód=&lt;M012&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="fatalerror">
-            <CalcId>101004</CalcId>
+            <CalcId>124</CalcId>
             <Msg>[Bejelentés azonosítás] Ha bejelölte a "Hiánypótlást", akkor  meg kell adni a "Hivatkozott ügyszámot" is!!   (Hibakód=&lt;M013&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="error">
-            <CalcId>101005</CalcId>
-            <CalcId>100002</CalcId>
             <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
@@ -3718,14 +3718,14 @@
             <Msg>[Adatszolgáltatás] Hibás adóazonosító!  (Hibakód=&lt;M014&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="error">
-            <CalcId>100012</CalcId>
-            <CalcId>100004</CalcId>
-            <CalcId>100011</CalcId>
-            <CalcId>100007</CalcId>
-            <CalcId>100008</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100013</CalcId>
             <CalcId>100009</CalcId>
             <CalcId>100010</CalcId>
-            <CalcId>100005</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100007</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120002</SearchFieldGroupId>
